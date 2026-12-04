@@ -269,3 +269,15 @@
 - 未纳入：汽车电池 AI 应用案例讨论（`obcn9xgp7y4xchgzm2r6aav2`）已发现、仍暂缓入库、等待飞书 AI 额度后补摘要和章节，不占 M40。3 秒 soundcore（`obcnc34k774x5gg69b9q5c3c`）按规则跳过，不编号、不建页。
 - 未决、仍并列：DSTE 的「应该是」「之类的」，以及公开资料里的 Develop Strategy To Execution，不写成就是战略拆解；let、Alert、日志；德盛的「应该是」；FD 的「应该」；FE 只限那句；AS／AEC／ASC 的「应该是」「吧」，打电话的 AEC 不判断是人还是架构；李阿友和李航友不合成一个名字；康特斯未知；Loop 的「应该是」，Rop 和 Roop 并列；ASR、DDR 的「我也不懂」，8 和 26 分开，查证全称不写成已确认；M32 罗兰贝格／鲁安贝格／蓝贝格，4 万台的年份，50 万台的口径；M33 WeRide／Vira、第三方／Betty、G Messenger、chef-robot；M34 60% 与 M31 70%，两三千与三千，骆建辉／陆杰伟／骆总；M35 卡地亚；M36 CAD／CAE、CE／CAE，荣海与「数字仿真 AI 负责人」；M37 第二阶段与第三阶段，数百与上百，ES／ESO；M38 分项金额与超 6000 万，明年与 2025 年；M39 飞轮奖／福伦奖，9 项／90 项，AIT。F143 不失效。
 - `kb-e5dcbd5b/` 仍然不存在。合入须 Jeff 确认。不自动合入。
+
+## 2026-12-04 · 入库 Jeff 答 2026-11-28、11-29、11-30、12-01、12-02
+
+- 来源是 Jeff 这五日的书面回答，各日 #1、#2、#3。全文进入 `raw/jeff-answers/`。原话不改字。「应该」「大概率」「估计」「我也不太清楚」「写作」「moutica」「卡地亚瑞」「Catia里」保留。查证和维护说明不写进原话栏。没有新会议，不分配 M 编号。最大会议仍是 M39。汽车电池会仍不入库、不占编号。没有 2026-11-21、2026-11-24 的回答，也不建 2026-12-03、2026-12-04 的回答文件。`AGENTS.md`、`robots.txt`、`.nojekyll`、`raw/meetings/` 未改。已入库的回答文件未改。`raw/jeff-answers/README.md` 只加上这五个文件的链接。
+- 2026-11-29 的原话写于 2026-12-01 18:08 北京时间（Asia/Shanghai）。文件名和说出日期仍用题目日 2026-11-29。2026-12-02 #3 先答「应该是ESOW，你可以网上查查看」，同日 15:03 补答「嗯，ESO是对的。」补答不覆盖前话。
+- 回答落在编译层。M25 这一处 SDE 是 fde负责人（F166），按 FDE 理解，不扩大，不与 FD、FE 合并用词。逐字稿「A 阵压平」是 ai压平（F167）。M27 的车段开发是车端开发（F168），三种出处并列。M34 的三种 loop 确实是三种意思（F169–F172），原话「写作」照录。骆建辉、陆杰伟、骆总是骆皆回（F173）。新建 `wiki/people/骆皆回.md`。骆建辉页、陆杰伟页改为短页。骆总不建页。F162 只在备注末尾指向 F173，主体、关系、客体、出处、说出日期未改，整行不失效。Motika 与 Motica 的正确说法是 moutica（F174）。Mico 见 F175，客体用题目里他用「对」确认的说法。M30 的 ISI 与同段 SI 应该是 RSI，模型自我进化（F176），不另写英文展开。卡地亚瑞其实是Catia里（F177）。TC是西门子的PLM系统（F178）。Catia是达索的3D设计软件（F179）。有些企业把他们集成使用（F180）。M30 的 Workday 与 Workbody 应该就是 workbuddy（F181）。M32 这一处 VRA 是 VLA（F182）。Vision-Language-Action 是维护查证，不是已确认全称。WeRide 与 Vira 先录原文（F183）。AIT 他也不太清楚（F184）。M31 只有 workbuddy（F185），保留「应该」，不把 Trae 并进来。G Messenger 大概率说的就是 Geely Mercedes-Benz（F186），Smart 未单独确认。应该是 ESOW（F187，同日失效，被 F188 取代）。补答确认是 ESO（F188）。Engineering Sign Off 是维护查证，不是已确认全称。
+- 新事实 F166–F188。旧行 F1–F165 未删。除 F162 备注追加指向、F187 补失效日和取代指向外，没有改旧行的主体、关系、客体、出处和说出日期。
+- 待办勾选框没有改成完成。这五天的回答没有写任何待办已完成。
+- 已按回答并列保留：M25 这一处 SDE 与「A 阵」；M27 车段／车端／车段开发老师；M34 三种 loop；骆建辉／陆杰伟／骆总（正名骆皆回，原文保留）；M31 Motika／Motica／Mico 与 moutica；M30 ISI／SI 与 RSI，Workday／Workbody 与 workbuddy；M35 卡地亚／卡地亚瑞／Catia里，以及 TC；M32 这一处 VRA 与 VLA；M33 WeRide／Vira 先录原文；M31 WorkBuddy／Work Buddy／Workbody 与 workbuddy；M33 G Messenger 与 Geely Mercedes-Benz；M37 ES／ESO 与两条回答，wiki 以 ESO 为准；M39 AIT 与「我也不太清楚」，摘要的「AI自动化测试」不当成已确认展开。
+- 未决、仍并列：M33 Schaeffler／chef-robot／chef；第三方／Betty；Smart 品牌用词未经他单独确认；M36 CAD／CAE、CE／CAE；M36 荣海与「数字仿真 AI 负责人」；M38 CLIPS；M38 分项金额与超 6000 万，明年与 2025 年；M39 飞轮奖／福伦奖，9 项／90 项；M27 G2／G二／G 二；以及上面旧日志里其他仍未答的并列。DSTE 的「应该是」「之类的」；let、Alert、日志；德盛的「应该是」；FD 的「应该」；FE 只限那句；AS／AEC／ASC 的「应该是」「吧」；李阿友和李航友不合成一个名字；康特斯未知；Loop 的「应该是」；ASR、DDR 的「我也不懂」；M32 罗兰贝格／鲁安贝格／蓝贝格，4 万台的年份，50 万台的口径；M34 60% 与 M31 70%，两三千与三千；M37 第二阶段与第三阶段，数百与上百。F143 不失效。F162 不失效。F187 失效，被 F188 取代。
+- 上面旧日志里「骆建辉不并入陆杰伟，也不并入骆总」不删。当前结论以 F173 为准。
+- `kb-e5dcbd5b/` 仍然不存在。合入须 Jeff 确认。不自动合入。

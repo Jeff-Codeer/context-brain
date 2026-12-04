@@ -30,9 +30,9 @@
 
 摘要写 Volkswagen and Horizon Robotics：从 China for China 升到 China for the World。章节「Volkswagen's Evolution from "China for China" to "China for the World" Strategy」写大众把策略说成 China and beyond，也就是 China for the world，初期不含欧洲。这一章没有写 Horizon Robotics。摘要的 Horizon Robotics 和这一章的平台叙述并列。
 
-摘要写 Renault and WeRide：雷诺出车辆，WeRide 出 L4 软件栈，第三方负责运营，仍在试点。章节「A Technology Partnership Pilot Case Between Renault and Vira for Level 4 Shuttles in Paris」写雷诺出车，Vira 出 L4 技术栈，Betty 负责运营，地点写巴黎。WeRide 和 Vira 并列。摘要的「第三方」和章节的 Betty 并列。不把 Betty 收成 WeRide，也不建人物页。
+摘要写 Renault and WeRide：雷诺出车辆，WeRide 出 L4 软件栈，第三方负责运营，仍在试点。章节「A Technology Partnership Pilot Case Between Renault and Vira for Level 4 Shuttles in Paris」写雷诺出车，Vira 出 L4 技术栈，Betty 负责运营，地点写巴黎。据 Jeff 答 2026-12-01 #2，WeRide 和 Vira 先录原文。原话：「先录原文」。两种写法并列，不判断是否同一家，不合成一个名字。摘要的「第三方」和章节的 Betty 并列。不把 Betty 收成 WeRide，也不建人物页。
 
-摘要写 Geely and Mercedes-Benz Smart Brand：研发主要在中国，欧洲伙伴管品牌。章节「Competency-complementary Sino-European Cooperation Driving Smart Brand's Success in Small EV Segment」写 G Messenger 在 smart 品牌上的合作，没有写 Mercedes-Benz，也没有写 Geely。G Messenger 和「Geely and Mercedes-Benz Smart」并列。
+摘要写 Geely and Mercedes-Benz Smart Brand：研发主要在中国，欧洲伙伴管品牌。章节「Competency-complementary Sino-European Cooperation Driving Smart Brand's Success in Small EV Segment」写 G Messenger 在 smart 品牌上的合作，没有写 Mercedes-Benz，也没有写 Geely。逐字稿写「G messengers cooperation on smart」。据 Jeff 答 2026-12-02 #2，G Messenger's 大概率听写错误，说的就是 Geely Mercedes-Benz。原话：「G Messenger's大概率听写错误，说的就是Geely Mercedes-Benz」。保留「大概率」。不把 G Messenger 写成另有一个合作方。三种原文与更正并列。他没有单独确认摘要里的 Smart 品牌用词，不把 Smart 写成已确认的事实。不改 raw。
 
 摘要写 Schaeffler and Chinese Partner Humanoid Robot：舍弗勒出运动部件和欧美市场入口，双方一起做人形机器人。章节「Cross-Regional Collaboration Trends Between Global Automotive Players and Related Cooperation Opportunities」写 chef-robot。Schaeffler 人形机器人合作和 chef-robot 并列，不合成一家或一个产品名。
 
